@@ -123,7 +123,7 @@ preUpgradeBackupCheck:
   enabled: false
   cnpgClusterName: langfuse-db
   maxAgeHours: 26 # a daily schedule plus two hours of slack
-  image: alpine/k8s:1.37.2
+  image: alpine/k8s:1.37.3
   resources:
     requests:
       cpu: 50m
