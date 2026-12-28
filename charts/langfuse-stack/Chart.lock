@@ -1,6 +1,6 @@
 dependencies:
 - name: langfuse
   repository: https://langfuse.github.io/langfuse-k8s
-  version: 2.4.1
-digest: sha256:18cf2ec2a66a3f7e8cdd88279d20a91eaa385d1a7e14b6f703062f22e72c196b
-generated: "2026-12-15T04:14:34.415336274Z"
+  version: 2.4.3
+digest: sha256:133e1179057678e9cc56edcd6672f97cccdfeb61a42a66d1afcbf1649bc0e5bf
+generated: "2026-12-27T22:05:44.40463926Z"
