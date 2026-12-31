@@ -1,29 +1,29 @@
 {
-  "version": "20.1.7",
+  "version": "20.1.8",
   "platforms": {
     "darwin-arm64": {
-      "url": "https://registry.npmjs.org/@ccusage/ccusage-darwin-arm64/-/ccusage-darwin-arm64-20.1.7.tgz",
-      "integrity": "sha512-7vBDm+cx2U8++B0NbuaDfHDFIrHD6PHdZ2WUs8tOZjZjCq8d74DTjfpOvSekwJN1BzUnWZOLJh5EjP3RT1Da2Q=="
+      "url": "https://registry.npmjs.org/@ccusage/ccusage-darwin-arm64/-/ccusage-darwin-arm64-20.1.8.tgz",
+      "integrity": "sha512-7xVEAa6ZnER7yHsJrMDy/vPsDWLO0zLR4kd4cCkae0jUTFpv0nhzsxduPuEnGUKoyY2ac0LzCzBmmSq+2Z07sA=="
     },
     "darwin-x64": {
-      "url": "https://registry.npmjs.org/@ccusage/ccusage-darwin-x64/-/ccusage-darwin-x64-20.1.7.tgz",
-      "integrity": "sha512-ko1xrGPAbI841L/tSKdalEHG3zxTKy1zfN0I+p5B1rFfNcRnbTYqcY+sfH/hDvSCeuR+e72IUfY7AXyoxhgBSw=="
+      "url": "https://registry.npmjs.org/@ccusage/ccusage-darwin-x64/-/ccusage-darwin-x64-20.1.8.tgz",
+      "integrity": "sha512-6nVLWv9KGrVKt9bb2PorSEZiKDzWpBypoNUQA25djs7ig8o3TBJDj5LCyjhpA9bERUU/FsSorGkvONxxIN0hfA=="
     },
     "linux-arm64": {
-      "url": "https://registry.npmjs.org/@ccusage/ccusage-linux-arm64/-/ccusage-linux-arm64-20.1.7.tgz",
-      "integrity": "sha512-xO92YJBEBBkhMy2Cvx1qb557RmqYeBvHaw68j30X1GDBt7IdMzHF7d6y+kEx12as1DzbAq52WaLeyPymB7NusA=="
+      "url": "https://registry.npmjs.org/@ccusage/ccusage-linux-arm64/-/ccusage-linux-arm64-20.1.8.tgz",
+      "integrity": "sha512-lfDJc31dYcpKd5/5wfSEsZ/+UqEyZb8GbeVdW3JnzgWa8so1uqoaEHr4jcoSigXASvAInMpZ/k48JVjcNSYbUA=="
     },
     "linux-x64": {
-      "url": "https://registry.npmjs.org/@ccusage/ccusage-linux-x64/-/ccusage-linux-x64-20.1.7.tgz",
-      "integrity": "sha512-E4khlnSoPS526HOPMVQI02gXQz6wsuaAvuMxs6yhQT5tphYxiPPBsdNiWtRSI3bz3zBoTbliPk5tiIvq3Sikgg=="
+      "url": "https://registry.npmjs.org/@ccusage/ccusage-linux-x64/-/ccusage-linux-x64-20.1.8.tgz",
+      "integrity": "sha512-PIsF/nyC6mFRMnsDlhiQ+G94bqiHs2atAsKo/yJSinF6rAjDkacn+il8dJ7wZotEFYgu6E38aVxaVjmxqiQrzQ=="
     },
     "win32-arm64": {
-      "url": "https://registry.npmjs.org/@ccusage/ccusage-win32-arm64/-/ccusage-win32-arm64-20.1.7.tgz",
-      "integrity": "sha512-Yj5RM3Se1f5OMS0QaD+vUrWF8Qb/0pNf57NipH9NRXr2JFrBUI4vfdj35b1zYIDfGUjpQJ+PLwRllvxdOdy2pQ=="
+      "url": "https://registry.npmjs.org/@ccusage/ccusage-win32-arm64/-/ccusage-win32-arm64-20.1.8.tgz",
+      "integrity": "sha512-MK/CYpm4K/afl/fvEEERLP5OI8JhEQio2H89xYrAGbP1RIHgfwGz22r90hkOpfBiISHVik0moI4gpZxZzjAWXg=="
     },
     "win32-x64": {
-      "url": "https://registry.npmjs.org/@ccusage/ccusage-win32-x64/-/ccusage-win32-x64-20.1.7.tgz",
-      "integrity": "sha512-8X2GBcaQf5RtVcwecRA4CHepB0LO6R7jOxzPq0JVSTYEiDnMSmq31kLHDSbNf7EkUUnqGA9OyAS6gIqqEoXEyw=="
+      "url": "https://registry.npmjs.org/@ccusage/ccusage-win32-x64/-/ccusage-win32-x64-20.1.8.tgz",
+      "integrity": "sha512-cC6YC/jYC2vW7q67wnJ/SrM02l8d24W1PLd95Ye1liPd0bbJCzRFTJWXTqo3lfzAAadJaKMH7NEc6lvMGVa+5w=="
     }
   }
 }
